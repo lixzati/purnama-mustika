@@ -1,0 +1,206 @@
+/* === General Page Styling === */
+body {
+  font-family: 'Segoe UI', sans-serif; /* Set a modern readable font */
+  background: linear-gradient(135deg, #3e1d1d, #6b2c2c); /* Gradient background */
+  color: #3e2723; /* Dark brown text color */
+  padding: 20px; /* Adds space **inside** the element, between its content and border. */
+}
+
+/* === Container for All Content === */
+.container {
+  max-width: 900px; /* Restrict page width */
+  margin: 0 auto; /* Center horizontally */
+  text-align: center;
+  position: relative; /* For absolute elements like admin icon */
+}
+
+/* === App Bar / Page Header === */
+.appbar {
+  background-color: #3e2723; /* Dark brown header */
+  color: #fff; /* White text */
+  padding: 15px;
+  border-radius: 12px;
+  font-size: 2rem;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); /* Shadow below header */
+  margin-bottom: 30px;
+}
+
+/* === Slideshow Image Styling === */
+.slideshow img {
+  width: 100%;
+  max-height: 300px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  object-fit: cover; /* Maintain image ratio while filling box */
+  margin-bottom: 20px;
+}
+
+/* === Menu Section Container (Breakfast/Drinks) === */
+.menu-section {
+  margin-top: 40px;
+  background: #fffaf5; /* Light creamy background */
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+/* === Section Titles === */
+.menu-section h2 {
+  font-size: 1.8rem;
+  color: #b76042; /* Soft brown */
+  border-bottom: 2px solid #cc9778;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+/* === Each Menu Item Block === */
+.item {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-bottom: 1px dashed #aaa; /* Line between menu items */
+  padding-bottom: 10px;
+}
+
+/* === Menu Item Image === */
+.menu-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  margin-right: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* === Quantity Input Field === */
+.item input[type="number"] {
+  width: 60px;
+  padding: 5px;
+  text-align: center;
+  flex-shrink: 0; /* Controls how a flex item behaves when there's not enough space in the flex container */
+}
+
+/* === Hot/Cold Dropdown === */
+.item select {
+  padding: 5px;
+  width: 80px;
+  flex-shrink: 0;
+}
+
+/* === Menu Group Separation === */
+#breakfast-menu {
+  margin-bottom: 40px;
+}
+
+#drink-menu {
+  margin-top: 10px;
+}
+
+/* === Cart / Receipt Box === */
+.cart {
+  margin-top: 10px;
+  background: #653716; /* Dark background like a receipt */
+  padding: 10px 20px 20px 20px;
+  border-radius: 10px;
+  font-family: 'Courier New', monospace; /* Receipt-style font */
+  /* Tells the browser to keep line breaks and spaces exactly as written in the HTML.
+   Useful for displaying things like receipts or code formatting */
+  white-space: pre-wrap;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  color: #fff;
+}
+
+/* === Receipt Title with Line === */
+.cart h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-top: 1px solid #fff;
+  border-bottom: 1px solid #fff;
+}
+
+/* === Submit Button Styling === */
+button {
+  background: #cc9778;
+  color: white;
+  font-weight: bold;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  /* Makes the element behave as a block-level element (takes up full width and starts on a new line).
+   Used especially for buttons or forms to stack them cleanly */
+  display: block;
+  /* Shorthand for margin: top right bottom left;
+   15px top, auto left/right (centers horizontally), 0px bottom */
+  margin: 15px auto 0 auto;
+}
+
+/* === Always Show Spinner Arrows on Input === */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: inner-spin-button;
+  opacity: 1;
+}
+
+/* === Dashed Line for Total Section in Cart === */
+.cart p {
+  border-top: 1px dashed #fff;
+  border-bottom: 1px dashed #fff;
+  padding: 10px 0;
+  margin: 15px 0 0 0;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+/* === Admin Icon Positioning === */
+.admin-icon {
+  position: absolute;
+  top: 18px;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  z-index: 999; /* Stay above all content */
+}
+
+/* === Admin Icon Image Style === */
+.admin-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%; /* Circular icon */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+
+/* === Hover Effect for Admin Icon === */
+.admin-icon img:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+.floating-star {
+  position: absolute;
+  top: 120px;     /* Adjust this up or down */
+  left: 20px;     /* Move left or right */
+  width: 30px;    /* Size of the star */
+  z-index: 20;
+  opacity: 0.8;
+  animation: float 4s infinite ease-in-out;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}

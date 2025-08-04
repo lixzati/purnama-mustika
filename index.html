@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Set character encoding and responsive layout -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  
+  <!-- Page Title -->
+  <title>Purnama Mustika Café</title>
+
+  <!-- Link to external CSS file for styling -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    
+    <!-- AppBar Header -->
+    <div class="appbar">Purnama Mustika Cafe</div>
+
+    <!-- Admin Icon: links to the admin panel -->
+    <a href="php/admin.php" class="admin-icon" title="Admin Page">
+      <img src="images/admin.png" alt="Admin" />
+    </a>
+
+    <!-- Slideshow / Background section at the top of the page -->
+    <div class="slideshow">
+      <img src="images/cd.jpg" alt="Cafe background" />
+    </div>
+
+    <main>
+      <!-- Menu Section: Contains all food and drink items -->
+      <section class="menu">
+
+        <!-- Breakfast Section: Food items -->
+        <div id="breakfast-menu" class="menu-section">
+          <h2>Breakfast Menu</h2>
+
+          <!-- Individual food item with data attributes for JavaScript -->
+          <div class="item" data-type="food" data-name="Big Platter" data-price="15.90">
+            <img src="images/bigplate.jpg" alt="Big Platter" class="menu-img" />
+            Big Platter - RM15.90
+            <input type="number" min="0" value="0" />
+          </div>
+
+          <!-- Repeat for each food item -->
+          <div class="item" data-type="food" data-name="Pancake" data-price="9.50">
+            <img src="images/pancake.jpg" alt="Pancake" class="menu-img" />
+            Pancake - RM9.50 
+            <input type="number" min="0" value="0" />
+          </div>
+
+          <div class="item" data-type="food" data-name="Yogurt Parfait" data-price="7.50">
+            <img src="images/parfaits.jpg" alt="Yogurt Parfait" class="menu-img" />
+            Yogurt Parfait - RM7.50 
+            <input type="number" min="0" value="0" />
+          </div>
+
+          <div class="item" data-type="food" data-name="Nasi Lemak" data-price="8.90">
+            <img src="images/nasilemak.jpg" alt="Nasi Lemak" class="menu-img" />
+            Nasi Lemak - RM8.90 
+            <input type="number" min="0" value="0" />
+          </div>
+
+          <div class="item" data-type="food" data-name="Mushroom Soup with Garlic Bread" data-price="10.00">
+            <img src="images/mushroombread.jpg" alt="Mushroom Soup with Garlic Bread" class="menu-img" />
+            Mushroom Soup with Garlic Bread - RM10.00 
+            <input type="number" min="0" value="0" />
+          </div>
+        </div>
+
+        <!-- Drinks Section -->
+        <div id="drink-menu" class="menu-section">
+          <h2>Drinks</h2>
+
+          <!-- Each drink has a temperature option (Hot/Cold) and quantity input -->
+          <div class="item" data-type="drink" data-name="Coffee" data-price="4.00">
+            <img src="images/coffee.jpg" alt="Coffee" class="menu-img" />
+            Coffee - RM4.00 
+            <select>
+              <option value="Hot">Hot</option>
+              <option value="Cold">Cold</option>
+            </select>
+            <input type="number" min="0" value="0" />
+          </div>
+
+          <!-- Repeat for each drink item -->
+          <div class="item" data-type="drink" data-name="Mocha" data-price="5.00">
+            <img src="images/mocha.jpg" alt="Mocha" class="menu-img" />
+            Mocha - RM5.00 
+            <select>
+              <option value="Hot">Hot</option>
+              <option value="Cold">Cold</option>
+            </select>
+            <input type="number" min="0" value="0" />
+          </div>
+
+          <div class="item" data-type="drink" data-name="Latte" data-price="5.50">
+            <img src="images/latte.jpg" alt="Latte" class="menu-img" />
+            Latte - RM5.50 
+            <select>
+              <option value="Hot">Hot</option>
+              <option value="Cold">Cold</option>
+            </select>
+            <input type="number" min="0" value="0" />
+          </div>
+
+          <div class="item" data-type="drink" data-name="Matcha" data-price="6.00">
+            <img src="images/matcha.jpg" alt="Matcha" class="menu-img" />
+            Matcha - RM6.00 
+            <select>
+              <option value="Hot">Hot</option>
+              <option value="Cold">Cold</option>
+            </select>
+            <input type="number" min="0" value="0" />
+          </div>
+
+          <div class="item" data-type="drink" data-name="Plain Water" data-price="1.00">
+            <img src="images/water.jpg" alt="Plain Water" class="menu-img" />
+            Plain Water - RM1.00 
+            <select>
+              <option value="Cold">Cold</option>
+              <option value="Hot">Hot</option>
+            </select>
+            <input type="number" min="0" value="0" />
+          </div>
+
+          <div class="item" data-type="drink" data-name="Lemon Honey" data-price="3.50">
+            <img src="images/lemon.jpg" alt="Lemon Honey" class="menu-img" />
+            Lemon Honey - RM3.50 
+            <select>
+              <option value="Hot">Hot</option>
+              <option value="Cold">Cold</option>
+            </select>
+            <input type="number" min="0" value="0" />
+          </div>
+
+          <div class="item" data-type="drink" data-name="Chocolate" data-price="4.50">
+            <img src="images/chocho.jpg" alt="Chocolate" class="menu-img" />
+            Chocolate - RM4.50 
+            <select>
+              <option value="Hot">Hot</option>
+              <option value="Cold">Cold</option>
+            </select>
+            <input type="number" min="0" value="0" />
+          </div>
+        </div>
+            <img src="images/star.png" class="floating-star" alt="Floating Star" />
+      </section>
+
+      <!-- Cart / Order Summary Section -->
+      <section class="cart">
+        <h2>ORDER SUMMARY</h2>
+
+        <!-- This div will display the list of items selected -->
+        <div id="order-list"></div>
+
+        <!-- Total Price Display, hidden by default -->
+        <p id="total-container" style="display:none;">Total: RM <span id="total">0.00</span></p>
+
+        <!-- Submit button triggers JavaScript function to handle order -->
+        <button onclick="submitOrder()">Submit Order</button>
+      </section>
+    </main>
+  </div>
+
+  <!-- Link to external JavaScript file -->
+  <script src="app.js"></script>
+</body>
+</html>
